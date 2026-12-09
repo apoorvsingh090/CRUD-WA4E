@@ -1,7 +1,7 @@
-
+<?php ob_start(); ?>
 <!DOCTYPE html>
 <html>
-<head>require_once "pdo.php";
+<head>
 
 <title>Apoorv Singh</title>
 <?php 

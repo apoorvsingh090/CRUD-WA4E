@@ -1,3 +1,4 @@
+<?php ob_start(); ?>
 <script>function doValidate() {
 
 console.log('Validating...');
